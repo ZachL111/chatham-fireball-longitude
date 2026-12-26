@@ -1,0 +1,120 @@
+Section 2. The entry in four copies of the list
+    2017-01-15   -45.8  -172.7  70.0 x 10^10 J  1.7 kt
+    2025-05-28   -45.8  -172.7  70.0 x 10^10 J  1.7 kt
+    2025-06-29   -46.1  172.7  68.7 x 10^10 J  1.7 kt
+    2026-12-24   -46.1  172.7  68.7 x 10^10 J  1.7 kt
+  [PASS] 45.8 S 172.7 W in the copies of 2017 and May 2025
+  [PASS] 46.1 S 172.7 E in the copies of June 2025 and December 2026
+  [PASS] the report says 46.1S, 172.7E
+  [PASS] the two positions are 1131 km apart
+  [PASS] 72 of 1074 entries have an impact energy of 1.7 kt or more
+  [PASS] 8 January 2014: moved from 1.3 S 147.6 E to 1.2 S 147.1 E
+  [PASS] the update changed the hemisphere of three entries: 2004-12-29, 2014-11-28, 2023-03-20
+  [PASS] of 6 revisions compared with independent records 2 made the entry worse, those of 2014-11-28 and
+         2023-01-17
+  [PASS] 17 January 2023: the flash comes 18 s before the new time
+  [PASS] 29 December 2004: sound at New Caledonia needs 0.19 km/s before and 0.32 km/s after the change;
+         expected bearing 20 and 60 degrees, observed 58
+
+Section 3.1. Published infrasound (delay, bearing; distance, bearing, mean speed for each position)
+    I36NZ IDC  1112 110.9  365 126.3 0.328  886 250.3 0.797
+    I36NZ GB   1184 130.0  365 126.3 0.308  886 250.3 0.748
+    I05AU IDC  9877 111.4 3158 110.4 0.320 2028 110.0 0.205
+    I05AU GB  10010 112.0 3158 110.4 0.316 2028 110.0 0.203
+    I22FR IDC 10812 151.4 3210 149.6 0.297 2705 170.1 0.250
+    I22FR GB  10900 150.0 3210 149.6 0.294 2705 170.1 0.248
+    I55US IDC 11862  26.5 3662  25.7 0.309 3532   6.8 0.298
+    I55US GB  11959 337.0 3662  25.7 0.306 3532   6.8 0.295
+    I07AU IDC 18902 134.5 5595 133.5 0.296 4540 138.7 0.240
+    I07AU GB  18904 133.0 5595 133.5 0.296 4540 138.7 0.240
+  [PASS] all entries of Table 2
+  [PASS] station positions from the bulletin lie 1.0 km (I55US) and 0.1 km (I07AU) from the centres of the
+         open arrays
+  [PASS] 36 detections of other fireballs at these stations: mean speed 0.22 to 0.33 km/s, median 0.29 km/s
+  [PASS] their bearings miss the expected ones by 3.5 degrees in the median and by 15 at most
+  [PASS] former position: all ten readings give 0.29 to 0.33 km/s, inside that range
+  [PASS] former position: four IDC bearings agree within 1.8 degrees at 0.30 to 0.32 km/s, the one at the
+         Chatham Islands is 15 degrees off
+  [PASS] present position, Chatham Islands: 139 and 120 degrees off, 0.80 and 0.75 km/s
+  [PASS] present position, Hobart: 1 and 2 degrees off, 0.21 and 0.20 km/s
+  [PASS] present position, New Caledonia: 19 and 20 degrees off, 0.25 and 0.25 km/s
+  [PASS] Hobart: both speeds from the present position are below those of the 36 detections
+  [PASS] Windless Bight: the bearing of 337 degrees misses the former position by 49 and the present one by 30
+         degrees
+
+Section 3.2. Position from the sound alone
+  [PASS] IDC solution 45.25 S 171.75 W: 96 km from the former and 1213 km from the present position
+  [PASS] in units of its error ellipse the former position lies at 0.85, the present one at 7.0 and 46.1 S
+         172.7 W at 1.2
+  [PASS] its origin time is 501 s before the flash, with an uncertainty of 502 s
+  [PASS] the IDC arrivals precede those of Gi and Brown by 2 to 133 s
+    IDC readings                  0.285 km/s    45.3 S 173.1 W, 58 km from the former, 1110 km from the present position, misfit 6.2
+    IDC readings                  0.300 km/s    45.3 S 172.8 W, 55 km from the former, 1134 km from the present position, misfit 2.6
+    IDC readings                  0.315 km/s    45.3 S 172.5 W, 63 km from the former, 1159 km from the present position, misfit 3.0
+    Gi and Brown without I55US    0.285 km/s    46.0 S 173.4 W, 57 km from the former, 1076 km from the present position, misfit 2.1
+    Gi and Brown without I55US    0.300 km/s    46.0 S 173.1 W, 37 km from the former, 1100 km from the present position, misfit 0.7
+    Gi and Brown without I55US    0.315 km/s    46.0 S 172.8 W, 27 km from the former, 1124 km from the present position, misfit 1.9
+  [PASS] the six solutions lie 27 to 63 km from the former and 1076 to 1159 km from the present position
+  [PASS] for 0.300 km/s the misfit is 5.1 and 1.1 at the former and 819 and 660 at the present position
+    IDC readings                  bearings only 45.3 S 172.1 W, 75 km from the former, 1186 km from the present position, misfit 0.8
+    Gi and Brown without I55US    bearings only 46.3 S 172.3 W, 65 km from the former, 1160 km from the present position, misfit 0.1
+  [PASS] the bearings alone put the source 65 and 75 km from the former and 1160 and 1186 km from the present
+         position
+    Gi and Brown with 337 degrees 0.300 km/s    46.5 S 174.2 W, 140 km from the former, 1012 km from the present position, misfit 91.7
+  [PASS] with the bearing of 337 degrees no position fits, the smallest misfit is 92
+
+Section 3.3. Raw recordings at two stations, all directions searched
+  [PASS] I55US: sensor I55H6 records 0.07 of the usual level, I55H4 is 1.0 s ahead of the wave front, the
+         other six fit it to 0.2 s
+  [PASS] I55US: 24 degrees and F = 19.1 without these two
+  [PASS] I55US: strongest beam from 22 degrees, F = 8.1, 202 minutes after the flash; former position at 26,
+         present at 7 degrees
+  [PASS] I55US: median ratio of the strongest beam over all windows 2.4
+  [PASS] I55US: a beam as strong from within 5 degrees of the source on 9 of 125 other days, from any
+         direction on 51
+  [PASS] I55US: within 10 degrees of 337 the ratio stays at or below 2.6, and at or below 2.0 in the interval
+         given by Gi and Brown
+  [PASS] Mount Erebus lies 25 km from the array at 333 degrees, within 4 degrees of 337
+  [PASS] I07AU: strongest beam from 135 degrees, F = 14.5, 317 minutes after the flash; former position at
+         134, present at 139 degrees
+  [PASS] I07AU: median ratio of the strongest beam over all windows 2.1
+  [PASS] I07AU: a beam as strong from within 5 degrees of the source on 13 of 105 other days, from any
+         direction on 30
+  [PASS] I07AU: from 229 to 300 minutes the ratio within 5 degrees of the present position stays at or below
+         3.7
+
+Section 4. Ground motion at CTZ, Chatham Islands
+  [PASS] two signals, 11 and 16 times the usual level, 22.4 and 24.3 minutes after the flash (12:09:44,
+         12:11:36)
+  [PASS] CTZ stands 23 km from the infrasound station and 386 km from the former position
+  [PASS] mean speed 0.29 and 0.26 km/s from the former, 0.66 and 0.61 km/s from the present position
+  [PASS] both signals fall between 19.7 and 25.6 minutes, when the sound passed the infrasound station
+  [PASS] from 45 to 67 minutes, when sound from the present position was due, at most 2.4 times the usual
+         level
+    OPZ 165 km from the present position, highest level when its sound was due: 1.5 (2 to 8 Hz), 1.8 (8 to 40 Hz); from 20 to 30 minutes 2.8
+    ODZ 199 km from the present position, highest level when its sound was due: 1.5 (2 to 8 Hz), 13.0 (8 to 40 Hz); from 20 to 30 minutes 1.4
+    TUZ 238 km from the present position, highest level when its sound was due: 1.6 (2 to 8 Hz), 1.5 (8 to 40 Hz); from 20 to 30 minutes 1.7
+    MQZ 266 km from the present position, highest level when its sound was due: 2.6 (2 to 8 Hz), 3.5 (8 to 40 Hz); from 20 to 30 minutes 1.4
+  [PASS] MQZ: 6.3 times the usual level in the earthquake at 69 to 70 minutes, but at most 1.4 times from 20
+         to 30 minutes
+    SYZ 279 km from the present position, highest level when its sound was due: 1.6 (2 to 8 Hz), 3.6 (8 to 40 Hz); from 20 to 30 minutes 1.5
+  [PASS] five seismometers 165 to 279 km from the present position stay at or below 2.6 times the usual level
+         when its sound was due
+  [PASS] bursts above 8 Hz in that interval at MQZ, ODZ, SYZ
+  [PASS] as loud in the same minutes of 4 of 599 other nights
+    closest: 30 s, magnitude 4.3, 10,053 km away, 122 km E of Yamada, Japan
+  [PASS] none of 15 earthquakes listed from 08:30 to 12:20 UT had a wave due within 25 s of either signal
+
+Section 5. Limits
+  [PASS] 46.1 S 172.7 W lies 33 km from the former position and 120 km from the IDC solution
+  [PASS] 46.1 S 172.7 W: the IDC reading at the Chatham Islands is 20 degrees off and needs 0.35 km/s, more
+         than any of the 36 detections
+  [PASS] this reading has a signal-to-noise ratio of 1.0, the lowest of the five, and was taken 72 s before
+         that of Gi and Brown
+  [PASS] 46.1 S 172.7 W: the other nine readings need 0.30 to 0.32 km/s
+  [PASS] seen from the Chatham Islands the path between 20 and 100 km altitude spans 125 to 135 degrees
+  [PASS] for the former position the arrival times date the source to -320 to -20 s (IDC) and -245 to +55 s
+         (Gi and Brown) from the flash, in nine of ten cases
+  [PASS] second Earth-fixed coordinate: +565 km for 172.7 E, -565 km for 172.7 W
+
+57 of 57 checks passed

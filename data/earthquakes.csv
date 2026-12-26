@@ -1,0 +1,16 @@
+catalogue,time_ut,latitude,longitude,depth_km,magnitude,place
+GeoNet,2014-11-28T08:34:21,-39.002,177.540,20.6,1.7,10 km north-east of Wairoa
+USGS,2014-11-28T08:36:36,36.6286,-97.981,5.846,3,"7 km N of Hillsdale, Oklahoma"
+USGS,2014-11-28T08:55:51,14.135,-92.656,18.6,4,"64 km SW of Brisas Barra de Suchiate, Mexico"
+GeoNet,2014-11-28T08:56:53,-43.513,171.580,13.3,2.3,10 km north-west of Methven
+USGS,2014-11-28T09:08:49,19.4096667,-155.6186667,-1.326,2.6,"26 km ESE of Honaunau-Napoopoo, Hawaii"
+GeoNet,2014-11-28T09:31:47,-38.972,176.187,10.0,1.7,30 km south of Taupo
+USGS,2014-11-28T09:42:16,-10.5477,124.4143,35,4.2,"77 km S of Soe, Indonesia"
+USGS,2014-11-28T09:47:03,18.3994,-67.4588,7,2.8,"23 km WNW of Rincón, Puerto Rico"
+USGS,2014-11-28T09:55:47,5.6406,61.2031,10,4.7,Carlsberg Ridge
+GeoNet,2014-11-28T10:42:33,-36.966,176.976,187.8,2.6,100 km east of Whangamata
+GeoNet,2014-11-28T11:06:33,-41.625,174.280,17.8,2.0,15 km east of Seddon
+GeoNet,2014-11-28T11:10:30,-40.625,175.874,25.1,1.6,10 km east of Eketahuna
+USGS,2014-11-28T11:32:07,-17.5321,-173.0883,10,4.9,"155 km NE of Neiafu, Tonga"
+USGS,2014-11-28T11:39:55,51.0572,179.2422,20.2,2.7,"Rat Islands, Aleutian Islands, Alaska"
+USGS,2014-11-28T11:57:16,39.4604,143.3761,30.61,4.3,"122 km E of Yamada, Japan"

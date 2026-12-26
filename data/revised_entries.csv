@@ -1,0 +1,7 @@
+fireball,quantity,until_may_2025,since_june_2025,independent,record
+2014-11-28,longitude,-172.7,172.7,-171.75,position computed from infrasound by the International Data Centre
+2019-05-21,time_ut,13:21:35,13:12:33,13:11:43,"signals at 13:34:25, 13:35:29 and 13:36:43 at the seismometers AUMAR, AUHPC and AUMBR, less the travel time of sound at 0.30 km/s (median)"
+2019-06-30,time_ut,16:52:58,16:52:47,16:52:47.7,brightest moment of the flash seen by GOES-17
+2020-05-09,time_ut,09:37:15,09:37:52,09:37:52.5,brightest moment of the flash seen by GOES-16
+2023-01-17,time_ut,06:56:59,06:57:17,06:56:59.3,brightest moment of the flash seen by GOES-18
+2023-03-20,longitude,132.6,-132.6,-132.50,median position of the flash seen by GOES-18

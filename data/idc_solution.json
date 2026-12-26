@@ -1,0 +1,11 @@
+{
+  "event": 606622964,
+  "author": "IDC",
+  "origin_time_ut": "2014-11-28T11:38:57.06",
+  "time_uncertainty_s": 501.7,
+  "latitude": -45.2511,
+  "longitude": -171.7487,
+  "semi_major_km": 223.3,
+  "semi_minor_km": 93.2,
+  "azimuth_deg": 102
+}

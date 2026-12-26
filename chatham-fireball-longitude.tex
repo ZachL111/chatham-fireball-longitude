@@ -1,0 +1,489 @@
+% Compile twice with pdfLaTeX or once with Tectonic. All references are embedded below.
+\documentclass[11pt,letterpaper,twoside]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=6.26in,textheight=8.75in,centering,
+            headheight=14pt,headsep=18pt,footskip=30pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{23,55,87}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+    pdfauthor={Zachary J. Lewis},
+    pdftitle={The longitude of the 28 November 2014 fireball from infrasound},
+    pdfsubject={Meteoroids and infrasound},
+    pdfkeywords={fireball, bolide, infrasound, CNEOS, Chatham Islands, International Monitoring System}]{hyperref}
+\urlstyle{same}
+\ifdefined\pdfgentounicode
+  \input{glyphtounicode}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{2.0em}
+\clubpenalty=10000
+\widowpenalty=9000
+\displaywidowpenalty=6000
+\raggedbottom
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\tabcolsep}{5pt}
+
+\theoremstyle{definition}
+\newtheorem{result}{Result}[section]
+\newcommand{\degr}{^\circ}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\makeatletter
+\def\ps@paper{%
+ \def\@oddhead{\normalfont\small\color{ink}\hfil
+    \textsc{The longitude of the 28 November 2014 fireball}\hfil\llap{\thepage}}%
+ \def\@evenhead{\normalfont\small\color{ink}\rlap{\thepage}\hfil
+    \textsc{Zachary J. Lewis}\hfil}%
+ \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\makeatother
+\pagestyle{paper}
+
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+  {\color{ink}\LARGE\bfseries The Longitude of the 28 November 2014\\[3pt]
+      Fireball from Infrasound\par}
+  \vspace{1em}
+  {\large Zachary J. Lewis\par}
+  \vspace{.3em}
+  {\small Independent researcher\quad
+     \href{mailto:zachthinksmedia@gmail.com}{\texttt{zachthinksmedia@gmail.com}}\par}
+  \vspace{.65em}
+  {\small December 2026\par}
+\end{center}
+
+\begin{abstract}
+The public fireball list of NASA's Center for Near Earth Object Studies (CNEOS) places the
+1.7~kt event of 28 November 2014 at $46.1\degr$S, $172.7\degr$E, off Otago, New Zealand.
+Until June 2025 the entry read $45.8\degr$S, $172.7\degr$W, 1131~km further east, beyond the
+Chatham Islands. We compare both positions with infrasound from five stations of the
+International Monitoring System. From the present position the sound would have had to reach
+the Chatham Islands at 0.75 to 0.80~km/s, from a direction at least $120\degr$ away from the
+observed one, and Hobart at only 0.20 to 0.21~km/s. From the former position the mean speed
+is 0.29 to 0.33~km/s at all five stations. The position that the International Data Centre
+computed from infrasound alone lies 96~km from the former and 1213~km from the present one.
+The raw recording from Antarctica gives a bearing of $24\degr$ (former position $26\degr$,
+present $7\degr$), but a published bearing of $337\degr$ fits neither. A seismometer on the
+Chatham Islands recorded two signals when sound from the former position was due. The letter
+E in the present entry is therefore very probably an error for W. The latitude, $45.8\degr$S
+or $46.1\degr$S, remains open.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+CNEOS publishes a list of fireballs detected by U.S.\ Government sensors, with time,
+position, altitude and energy for most events \cite{cneos}. It is the main public record of
+the impacts of metre-sized objects and is used to derive their orbits and strengths
+\cite{brown2016} and to relate the energy of a fireball to its infrasound
+\cite{gibrown2017}. For many events CNEOS also publishes a light-curve report, which shows
+the brightness of the flash against time and repeats position and energy \cite{report}. In
+June 2025 it replaced the files of these reports and revised many entries \cite{notes}.
+
+One of the revised entries is the fireball of 28 November 2014, 11:47:18 UT. Its impact
+energy of 1.7~kt (kilotons of TNT) is reached by only 72 of the 1074 entries of December
+2026. The revision moved it across the 180th meridian, from the eastern to the western side
+of the Chatham Islands. The longitude kept its value of $172.7\degr$ and changed its letter
+from W to E, and the latitude changed by $0.3\degr$. We call $45.8\degr$S, $172.7\degr$W, as
+listed until June 2025, the former position and $46.1\degr$S, $172.7\degr$E, as listed since
+then, the present position. They are 1131~km apart. The infrasound of the event, which is
+sound below the range of hearing, was recorded at five stations 365 to 5595~km from the
+former position and decides between the two.
+
+\begin{result}\label{res:main}
+Four of the five stations can separate the two positions, and all four contradict the
+present one. The published readings (all but one bearing), the position computed by the
+International Data Centre, the raw recording from Antarctica and a seismometer on the
+Chatham Islands agree with a source within about 100~km of the former position.
+\end{result}
+
+\paragraph{Earlier work.} Gi and Brown \cite{gibrown2017} measured the infrasound of this
+event at the same five stations as part of a survey of 78 fireballs. They looked for signals
+from the former position, which was the listed one at the time, and their readings agree
+with it in time at all five stations and in direction at four. Brown et al.\
+\cite{brown2016} computed an orbit for the event, also from the former position. Fernando et
+al.\ \cite{fernando2024} compared infrasound with the listed position of the fireball of 8
+January 2014 in a similar way and noted that the list and the light-curve report gave two
+different places. Devillepoix et al.\ \cite{devillepoix2019} found one listed position to be
+about 100~km in error. Duran and Loeb \cite{duran2026} compared the listed positions of 137
+fireballs with infrasound bearings. They also compared two versions of the list and give
+$345.4\degr$ as the largest change of a longitude. That is twice $172.7\degr$, so it is the
+change discussed here, but they do not name the event or ask which value is right. Davis
+\cite{davis2026} counted, over eleven archived versions, seven events that moved by 4 to 22
+minutes or changed hemisphere, without naming them. We found no earlier report that the
+present longitude of this event is wrong.
+
+\section{The entry}\label{sec:entry}
+
+Table~\ref{tab:entry} shows the entry in four copies of the list. The light-curve report of
+the event, in its present version, gives the position as ``Lat 46.1S, Lon 172.7E''
+\cite{report}. The revised list agrees with this report in latitude, hemisphere and energy,
+so the error probably entered the list from there. CNEOS had announced that the data of the
+reports would be taken into the list \cite{report}. This happened to the fireball of 8
+January 2014, which the revision moved from $1.3\degr$S, $147.6\degr$E to $1.2\degr$S,
+$147.1\degr$E, the place that its report had given before \cite{fernando2024}. We do not
+know what the report of November 2014 said before June 2025, since we found no copy of the
+replaced file.
+
+\begin{table}[t]
+\centering
+\caption{The entry of 28 November 2014, 11:47:18 UT, in four copies of the CNEOS list, with the radiated and the impact energy.}
+\label{tab:entry}
+\small
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+Copies of & Latitude & Longitude & Radiated ($10^{10}$ J) & Impact (kt)\\
+\midrule
+15 January 2017 and 28 May 2025   & $45.8\degr$S & $172.7\degr$W & 70.0 & 1.7\\
+29 June 2025 and 24 December 2026 & $46.1\degr$S & $172.7\degr$E & 68.7 & 1.7\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The same revision changed the hemisphere of two other entries, and in both cases the change
+was correct. The fireball of 20 March 2023 moved from $132.6\degr$E to $132.6\degr$W, and
+NASA's list of fireballs seen by the lightning mappers of weather satellites gives
+$23.8\degr$S, $133.0\degr$W \cite{glmlist}. The fireball of 29 December 2004 moved from
+$171.8\degr$E to $171.8\degr$W. Its infrasound reached New Caledonia from a bearing of
+$58\degr$ \cite{ens2012,gibrown2017}, where the new longitude leads to $60\degr$ and a mean
+speed of 0.32~km/s and the old one to $20\degr$ and 0.19~km/s.
+
+We found the entry of 2014 when we compared six changes with independent records. That of
+2004 was not yet among them. Four new values fit better than the old ones. Two fit less
+well, the position of 2014 and the time of 17 January 2023, 18~s after the flash seen by
+GOES-18.
+
+\section{Infrasound}\label{sec:sound}
+
+\subsection{Published readings}\label{sec:published}
+
+Two analyses of the event are public. The International Data Centre (IDC) of the
+Comprehensive Nuclear-Test-Ban Treaty Organization, which evaluates the recordings of the
+International Monitoring System, measured arrival time and direction at five stations. Its
+readings are part of the bulletin of the International Seismological Centre \cite{isc}, from
+whose distances and azimuths we also took the positions of the stations. Gi and Brown
+\cite{gibrown2017} measured the signals at the same five stations independently of the IDC.
+For each reading we compute the geodesic distance $d$ from the station to a trial position
+on the WGS84 ellipsoid, the initial bearing of that geodesic, and the mean speed $v=d/\Delta
+t$, where $\Delta t$ is the delay after the flash (Table~\ref{tab:sound},
+Figure~\ref{fig:sound}a).
+
+\begin{table}[t]
+\centering
+\caption{Infrasound readings and the two positions. Bearings are in degrees east of north
+at the station. For each position the table gives the distance, the expected bearing and the
+mean speed that the delay implies. IDC: International Data Centre. GB: Gi and Brown.}
+\label{tab:sound}
+\small
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Former position} & \multicolumn{3}{c}{Present position}\\
+\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Station & & Delay (s) & Bearing & km & Bearing & km/s & km & Bearing & km/s\\
+\midrule
+Chatham Islands (I36NZ) & IDC &  1112 & 110.9 &  365 & 126.3 & 0.328 &  886 & 250.3 & 0.797\\
+                        & GB  &  1184 & 130.0 &      &       & 0.308 &      &       & 0.748\\
+Hobart (I05AU)          & IDC &  9877 & 111.4 & 3158 & 110.4 & 0.320 & 2028 & 110.0 & 0.205\\
+                        & GB  & 10010 & 112.0 &      &       & 0.316 &      &       & 0.203\\
+New Caledonia (I22FR)   & IDC & 10812 & 151.4 & 3210 & 149.6 & 0.297 & 2705 & 170.1 & 0.250\\
+                        & GB  & 10900 & 150.0 &      &       & 0.294 &      &       & 0.248\\
+Windless Bight (I55US)  & IDC & 11862 &  26.5 & 3662 &  25.7 & 0.309 & 3532 &   6.8 & 0.298\\
+                        & GB  & 11959 & 337.0 &      &       & 0.306 &      &       & 0.295\\
+Warramunga (I07AU)      & IDC & 18902 & 134.5 & 5595 & 133.5 & 0.296 & 4540 & 138.7 & 0.240\\
+                        & GB  & 18904 & 133.0 &      &       & 0.296 &      &       & 0.240\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two tables of Gi and Brown \cite{gibrown2017}, the second of which mostly reprints
+measurements of Ens et al.\ \cite{ens2012}, also hold 36 detections of other fireballs at
+these five stations. Their mean speeds lie between 0.22 and 0.33~km/s, with a median of
+0.29~km/s, and the observed bearings miss the expected ones by $3.5\degr$ in the median and
+by $15\degr$ at most. From the former position all ten readings give speeds inside this
+range. From the present position the sound would have crossed the 886~km to the Chatham
+Islands at 0.75 or 0.80~km/s, more than twice the speed of sound, and would have arrived
+from the west-south-west, whereas both analyses found it coming from the south-east
+quadrant. At Hobart the direction is nearly the same for both positions, but the present one
+lies 1130~km closer and needs a mean speed of 0.20 to 0.21~km/s, lower than in any of these
+detections. In New Caledonia the observed bearings miss the present position by $19\degr$
+and $20\degr$, more than in any of the 36 detections, and the former by less than $2\degr$.
+At Windless Bight the IDC bearing misses the present position by $20\degr$ and the former by
+$1\degr$, while the bearing of $337\degr$ in the table of Gi and Brown fits neither
+(Section~\ref{sec:raw}).
+
+\subsection{Position from the sound alone}\label{sec:location}
+
+The bulletin gives an IDC solution for these five readings (event 606622964) at
+$45.25\degr$S, $171.75\degr$W, with an error ellipse of semi-axes 223 and 93~km that should
+hold in nine of ten cases \cite{isc}. It names no source. The origin time is 501~s before
+the flash with a stated uncertainty of 502~s. Each of the arrivals falls 2 to 133~s before
+the start of the signal that Gi and Brown assigned to the fireball at the same station, so
+both analyses describe the same signals. The solution lies 96~km from the former position,
+which is inside the ellipse. The present position is 1213~km away, about seven times as far
+as the ellipse reaches in that direction.
+
+As a check we located the source ourselves, without either listed position. Let $\theta_i$
+be the observed bearing and $\Delta t_i$ the delay at station $i$. For a source at $x$ let
+$\beta_i(x)$ be the expected bearing and $d_i(x)$ the distance. The best position $x$ for an
+assumed mean speed $v_0$ minimises
+\begin{equation}\label{eq:misfit}
+  \sum_{i}\left(\frac{\theta_i-\beta_i(x)}{\sigma_i}\right)^{2}
+  +\sum_{i}\left(\frac{d_i(x)/\Delta t_i-v_0}{0.02\ \mathrm{km/s}}\right)^{2},
+\end{equation}
+where we take $\sigma_i=5\degr$, which corresponds to the scatter of the 36 detections, and
+$12\degr$ at the nearest station, where the two analyses differ by $19\degr$. For
+$v_0=0.285$, 0.300 and 0.315~km/s, and for either set of readings, the six best positions
+lie 27 to 63~km from the former and 1076 to 1159~km from the present position. For
+$v_0=0.300$~km/s the sum is 5.1 and 1.1 at the former position and 819 and 660 at the
+present one. The bearings alone, without any assumption on speed or time of origin, give 65
+and 75~km from the former position. The reading of Gi and Brown at Windless Bight was left
+out, since no position fits it together with their other four readings. It would raise the
+smallest sum from 0.7 to 92.
+
+\subsection{Raw recordings}\label{sec:raw}
+
+Gi and Brown searched for signals from the listed direction, so their bearings are not fully
+independent of the former position. The recordings of two of the five stations are open
+\cite{imsdata}. Each station is an array of eight pressure sensors spread over two to four
+kilometres, so the direction of a wave follows from the delays between them. We searched
+both recordings in all directions for waves that cross the array at 0.30 to 0.43~km/s, in
+windows of 100~s between 0.1 and 0.5~Hz. For each direction the signals are added with the
+expected delays to a beam. The F ratio compares the power common to all sensors with the
+power of their differences. Its median over the strongest beams is 2.4 and 2.1.
+
+At Windless Bight, Antarctica, the strongest beam of the 110 minutes searched arrives 202
+minutes after the flash from $22\degr$, with $F=8.1$. One of the eight sensors recorded
+almost nothing, and another runs 1.0~s ahead of the wave front that fits the other six to
+0.2~s. Without these two the bearing is $24\degr$ and $F=19.1$. The former position lies at
+$26\degr$, the present one at $7\degr$. In the same hours of 125 other days a beam as strong
+as $F=8.1$ came from within $5\degr$ of the former position on 9 days and from any direction
+on 51.
+
+The bearing of $337\degr$ in the table of Gi and Brown misses the former position by
+$49\degr$ and the present one by $30\degr$. The recording holds no such signal from there.
+Within $10\degr$ of this bearing $F$ stays at or below 2.0 in the interval that they give
+and 2.6 in the whole recording. We do not know how the value arose. A sign may have been
+lost, since $337=360-23$. The active volcano Mount Erebus, 25~km from the station, also lies
+within $4\degr$ of that direction.
+
+At Warramunga, Australia, the strongest beam of the 175 minutes searched arrives after 317
+minutes from $135\degr$, with $F=14.5$. The two positions lie at $134\degr$ and $139\degr$,
+too close to be told apart. Sound from the present position was due from 229 minutes on, but
+until 300 minutes no beam from within $5\degr$ of it exceeds $F=3.7$. Between 260 and 375
+minutes a beam as strong as $F=14.5$ came from within $5\degr$ of the former position on 13
+of 105 other days.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/sound.pdf}
+\caption{(a) Observed bearings at the five stations, drawn as great circles. Solid lines:
+International Data Centre. Dashed lines: Gi and Brown, without the bearing of $337\degr$ at
+Windless Bight (Section~\ref{sec:raw}). (b) Vertical ground motion at the seismometer CTZ
+between 2 and 8~Hz, relative to the median level of the recording. The bands mark the arrival
+of sound from the two positions at mean speeds between 0.22 and 0.33~km/s. The motion at 69 to
+70 minutes comes from an earthquake of magnitude 2.9 at a distance of 713~km
+\cite{geonetcat}.}
+\label{fig:sound}
+\end{figure}
+
+\section{Ground motion}\label{sec:ctz}
+
+The sound of a fireball also shakes the ground when it arrives, and seismometers up to some
+hundreds of kilometres away can record it \cite{fernando2024}. The seismometer CTZ of the
+GeoNet network stands on the Chatham Islands, 23~km from the infrasound station and 386~km
+from the former position \cite{geonet}. Averaged over 5~s, its vertical component shows two
+signals between 2 and 8~Hz, 11 and 16 times the usual level, 22.4 and 24.3 minutes after the
+flash (Figure~\ref{fig:sound}b). They correspond to mean speeds of 0.29 and 0.26~km/s from
+the former and of 0.66 and 0.61~km/s from the present position. Both fall in the 19.7 to
+25.6 minutes in which Gi and Brown found the sound at the infrasound station. Between 45 and
+67 minutes, when sound from the present position was due, the motion stays below 2.5 times
+the usual level. On 4 of 599 other nights, counted after we had noticed the signals, the
+motion 18.9 to 24.5 minutes after 11:47:18 UT was as strong as in the second. In one of the
+four most of the recording is missing.
+
+No listed earthquake explains the signals. None of the 15 that the United States Geological
+Survey \cite{usgs}, from magnitude 2.5 on, and GeoNet \cite{geonetcat} list between 08:30
+and 12:20 UT had a P or S wave due within 25~s of either signal. The closest, of magnitude
+4.3 and 10,050~km away off Japan, misses by 30~s. The bulletin of the International
+Seismological Centre \cite{isc} lists 39 events between 11:20 and 12:14 UT, and those with a
+wave due within 25~s were of magnitude 2.1 or less and over 9900~km away. An unlisted
+earthquake about 1100~km away could produce two signals 112~s apart, its P and S waves, but
+stations on the South Island should have recorded it too. The seismometer MQZ near
+Christchurch, where the earthquake of magnitude 2.9 marked in Figure~\ref{fig:sound}b
+reached 6.3 times the usual level, stays below 1.5 times between 20 and 30 minutes. The
+horizontal components give no usable direction, so only the time of the record counts.
+
+Five GeoNet seismometers on the South Island, among them MQZ, lie 165 to 279~km from the
+present position. Between 2 and 8~Hz they all stay below 3 times the usual level when sound
+from there was due. Three of them recorded bursts of a few seconds above 8~Hz in that
+interval, but such bursts are frequent there on this and on the neighbouring nights. The
+strength of the sound at these stations is unknown, so this does not exclude the present
+position.
+
+\section{Limitations}\label{sec:limits}
+
+The infrasound fixes the area of the source and the side of the 180th meridian, but not the
+exact point. If only the letter of the present entry is corrected, it reads $46.1\degr$S,
+$172.7\degr$W. This point lies 33~km from the former position and 120~km from the IDC
+solution, just outside the ellipse. Only the IDC reading at the Chatham Islands
+distinguishes between the two points. It fits the corrected entry less well, since it misses
+the direction by $20\degr$ instead of $15\degr$ and needs a mean speed of 0.35~km/s,
+slightly more than in any of the 36 other detections.
+
+This reading is itself uncertain. It differs from that of Gi and Brown by $19\degr$, was
+taken 72~s earlier, and has in the bulletin a signal-to-noise ratio of 1.0, the lowest of
+the five. Seen from the Chatham Islands, the path of the fireball between 100 and 20~km
+altitude, computed from the velocity in the list, spans bearings of $125\degr$ to
+$135\degr$, which agrees with the $130\degr$ of Gi and Brown. Both readings are at least
+$120\degr$ from the direction of the present position. The recordings of this station, of
+Hobart and of New Caledonia are not public, and we have not seen them. We made no correction
+for the wind, which contributes to the scatter of the 36 detections.
+
+All infrasound evidence rests on the same five recordings, read more than once. Another
+source could produce the same readings only if it lay in the same area and sounded within
+minutes of the flash. In nine of ten cases the scatter of the 36 speeds allows, for the
+former position, 245~s before to 55~s after the flash by the times of Gi and Brown, but 320
+to 20~s before it by those of the IDC.
+
+The original measurements of the U.S.\ Government sensors would settle the question. At the
+listed altitude the second Earth-fixed coordinate is $+565$~km for E and $-565$~km for W.
+
+\section{Data and verification}\label{sec:verification}
+
+The program \code{verify.py} recomputes the numbers in this paper from the files in
+\code{data/} and compares them with the printed values. It does not cover the position
+quoted from the list of the lightning mappers, the measurements for the other revised
+entries, the earthquake marked in Figure~\ref{fig:sound}b, the horizontal components of CTZ,
+the neighbouring nights on the South Island and the events of the ISC bulletin, which is not
+reproduced here. The recordings are included unchanged for the hours used, the counts for
+other days and nights as tables. The expected output is in \code{verification.txt}, and all
+files are at
+\href{https://github.com/ZachL111/chatham-fireball-longitude}{\mbox{github.com/ZachL111/chatham-fireball-longitude}}.
+
+\paragraph{Data and acknowledgements.} The fireball list and the light-curve report come
+from CNEOS at NASA's Jet Propulsion Laboratory, earlier versions of the list from the
+Internet Archive. The infrasound recordings were accessed from the NSF NGF data archive
+operated by EarthScope Consortium (NSF award 2435260), network IM. We acknowledge the New
+Zealand GeoNet programme and its sponsors NHC, Earth Sciences NZ, LINZ, NEMA and MBIE for
+providing data/images used in this study. This research has made use of the
+\href{https://neo-bolide.ndc.nasa.gov/}{\mbox{neo-bolide.ndc.nasa.gov}} website, which was
+developed and operated by NASA's Asteroid Threat Assessment Project thanks to funding from
+NASA's Planetary Defense Coordination Office. Other entries were compared with data of
+NOAA's GOES satellites and of seismometer network S1
+(\href{https://doi.org/10.7914/SN/S1}{doi:10.7914/SN/S1}). Sources, terms and details are in
+\code{data/README.md}.
+
+\section*{AI assistance and verification}
+
+This is an unrefereed preprint and has not undergone human peer review. Zachary J.\ Lewis is
+the sole author. The author credits Claude Opus 5.6 and Claude Fable 5.2 (Anthropic) as AI
+research assistants. AI tools helped find the discrepancy, write the analysis code and
+prepare the manuscript. The checks in \code{verify.py} cover the arithmetic and the stated
+comparisons, not the correctness of the source data.
+
+{\small
+\begin{thebibliography}{99}
+\bibitem{brown2016}
+P.~Brown, P.~Wiegert, D.~Clark, and E.~Tagliaferri,
+\emph{Orbital and physical characteristics of meter-scale impactors from airburst observations},
+Icarus \textbf{266} (2016), 96--111.
+\href{https://doi.org/10.1016/j.icarus.2015.11.022}{doi:10.1016/j.icarus.2015.11.022}.
+
+\bibitem{davis2026}
+J.~W. Davis,
+\emph{Checking NASA: exact checks on public space data},
+version~2, Zenodo, 21 December 2026.
+\href{https://doi.org/10.5281/zenodo.25095930}{doi:10.5281/zenodo.25095930}.
+
+\bibitem{devillepoix2019}
+H.~A.~R. Devillepoix et al.,
+\emph{Observation of metre-scale impactors by the Desert Fireball Network},
+Mon.\ Not.\ R.\ Astron.\ Soc.\ \textbf{483} (2019), 5166--5178.
+\href{https://doi.org/10.1093/mnras/sty3442}{doi:10.1093/mnras/sty3442}.
+
+\bibitem{duran2026}
+V.~Duran and A.~Loeb,
+\emph{Calibration of CNEOS fireball velocities and the robustness of nominally hyperbolic events},
+New Astron.\ \textbf{131} (2027), 102688.
+\href{https://doi.org/10.1016/j.newast.2026.102688}{doi:10.1016/j.newast.2026.102688}.
+
+\bibitem{ens2012}
+T.~A. Ens, P.~G. Brown, W.~N. Edwards, and E.~A. Silber,
+\emph{Infrasound production by bolides: A global statistical study},
+J.\ Atmos.\ Sol.-Terr.\ Phys.\ \textbf{80} (2012), 208--229.
+\href{https://doi.org/10.1016/j.jastp.2012.01.018}{doi:10.1016/j.jastp.2012.01.018}.
+
+\bibitem{fernando2024}
+B.~Fernando et al.,
+\emph{Seismic and acoustic signals from the 2014 `interstellar meteor'},
+Geophys.\ J.\ Int.\ \textbf{238} (2024), 1027--1039.
+\href{https://doi.org/10.1093/gji/ggae202}{doi:10.1093/gji/ggae202}.
+
+\bibitem{gibrown2017}
+N.~Gi and P.~Brown,
+\emph{Refinement of bolide characteristics from infrasound measurements},
+Planet.\ Space Sci.\ \textbf{143} (2017), 169--181.
+\href{https://doi.org/10.1016/j.pss.2017.04.021}{doi:10.1016/j.pss.2017.04.021}.
+
+\bibitem{geonetcat}
+GNS Science,
+\emph{GeoNet Aotearoa New Zealand Earthquake Catalogue}, GNS Science, GeoNet (1970).
+\href{https://doi.org/10.21420/0S8P-TZ38}{doi:10.21420/0S8P-TZ38}, read 24 December 2026.
+
+\bibitem{geonet}
+GNS Science,
+\emph{GeoNet Aotearoa New Zealand Seismic Digital Waveform Dataset}, stations CTZ, MQZ, ODZ, OPZ, SYZ and TUZ,
+GNS Science (2021).
+\href{https://doi.org/10.21420/G19Y-9D40}{doi:10.21420/G19Y-9D40}.
+
+\bibitem{isc}
+International Seismological Centre,
+\emph{On-line Bulletin}, event 606622964 (2026).
+\href{https://doi.org/10.31905/D808B830}{doi:10.31905/\allowbreak D808B830}. Procedures in
+R.~J. Willemann and D.~A. Storchak,
+\emph{Data Collection at the International Seismological Centre},
+Seismol.\ Res.\ Lett.\ \textbf{72} (2001), 440--453.
+\href{https://doi.org/10.1785/gssrl.72.4.440}{doi:10.1785/gssrl.72.4.440}.
+
+\bibitem{glmlist}
+NASA Asteroid Threat Assessment Project,
+\emph{Bolide Detections from Geostationary Lightning Mapper},
+\href{https://neo-bolide.ndc.nasa.gov/}{neo-bolide.ndc.nasa.gov}, read 24 December 2026, with the
+\href{https://neo-bolide.ndc.nasa.gov/\#/eventdetail/64261ec629225272c6a56ede}{record of 20 March 2023}.
+
+\bibitem{cneos}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireball and Bolide Data},
+\href{https://cneos.jpl.nasa.gov/fireballs/}{cneos.jpl.nasa.gov/\allowbreak fireballs}, read 24 December 2026.
+
+\bibitem{report}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireballs: Lightcurve Data}, with the report \emph{Bolide Detection Notification: 2014-332},
+\href{https://cneos.jpl.nasa.gov/fireballs/lc/2014.332.114718.txt}{cneos.jpl.nasa.gov/\allowbreak fireballs/lc/\allowbreak 2014.332.114718.txt},
+read 24 December 2026.
+
+\bibitem{notes}
+NASA/JPL Center for Near Earth Object Studies,
+\emph{Fireballs: Operational Notes}, entry of 23 June 2025,
+\href{https://cneos.jpl.nasa.gov/fireballs/notes.html}{cneos.jpl.nasa.gov/\allowbreak fireballs/\allowbreak notes.html}, read 24 December 2026.
+
+\bibitem{usgs}
+U.S. Geological Survey,
+\emph{Advanced National Seismic System (ANSS) Comprehensive Catalog of Earthquake Events and Products} (2017).
+\href{https://doi.org/10.5066/F7MS3QZH}{doi:10.5066/F7MS3QZH}, read 24 December 2026.
+
+\bibitem{imsdata}
+Various Institutions,
+\emph{International Miscellaneous Stations}, network IM,
+International Federation of Digital Seismograph Networks (1965).
+\href{https://doi.org/10.7914/vefq-vh75}{doi:10.7914/vefq-vh75}.
+
+\end{thebibliography}
+}
+
+\end{document}
